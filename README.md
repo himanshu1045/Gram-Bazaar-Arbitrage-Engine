@@ -9,6 +9,19 @@ Small-scale farmers in Karnataka typically sell their harvest at the nearest loc
 - **Looker Visualization**: Interactive dashboard with Profit Heatmaps and "Top 3 Most Profitable Markets" recommendations.
 - **Unit Standardization**: Automatically converts "Bags" and "Quintals" to a standard KG unit.
 
+## Dashboard Visualization
+The interactive dashboard for this project is hosted on Looker Studio. It provides real-time arbitrage insights, profit heatmaps, and market recommendations.
+
+### [View Interactive Dashboard Here](REPLACE_WITH_YOUR_LOOKER_STUDIO_LINK)
+
+### Features shown in the Dashboard:
+- **Geospatial Profit Heatmap**: Visualizes the most profitable markets based on the farmer's location.
+- **Top 3 Recommendations**: Dynamically ranks markets by "True Net Profit."
+- **Cost Analysis**: Breakdown of transportation costs vs. market fees.
+- **Price Trends**: Historical price analysis for selected crops.
+
+---
+
 ## Data Structure
 - `market_prices.csv`: Daily price data for different crops and units.
 - `market_registry.csv`: Information about markets, including geographic coordinates and entry fees.
