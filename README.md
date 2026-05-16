@@ -12,7 +12,7 @@ Small-scale farmers in Karnataka typically sell their harvest at the nearest loc
 ## Dashboard Visualization
 The interactive dashboard for this project is hosted on Looker Studio. It provides real-time arbitrage insights, profit heatmaps, and market recommendations.
 
-### [View Interactive Dashboard Here](REPLACE_WITH_YOUR_LOOKER_STUDIO_LINK)
+### [View Interactive Dashboard Here](https://datastudio.google.com/reporting/ec6a94b0-4411-44d0-ae7c-77c4c27a0716)
 
 ### Features shown in the Dashboard:
 - **Geospatial Profit Heatmap**: Visualizes the most profitable markets based on the farmer's location.
